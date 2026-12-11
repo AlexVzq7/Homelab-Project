@@ -94,4 +94,28 @@ vms = {
     clone_node  = "home"    # où se trouve le template debian (400)
     bridge      = "VnetLan"
   }
+  "openshell" = {
+    vm_id       = 408
+    description = "NVIDIA OpenShell (sandbox agents IA, Docker)"
+    template    = "debian"
+    cores       = 2
+    memory      = 4096
+    disk_size   = 40
+    ip          = "192.168.1.110/24"
+    username    = "debian"
+    node        = "home"
+    bridge      = "VnetLan"
+  }
+  "docker-sandbox" = {
+    vm_id       = 409
+    description = "Docker Sandboxes (sbx, microVM via KVM imbriqué)"
+    template    = "debian"
+    cores       = 2
+    memory      = 4096
+    disk_size   = 40
+    ip          = "192.168.1.111/24"
+    username    = "debian"
+    node        = "home"
+    bridge      = "VnetLan"
+  }
 }
