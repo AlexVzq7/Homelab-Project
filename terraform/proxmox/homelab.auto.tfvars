@@ -103,7 +103,8 @@ vms = {
     disk_size   = 40
     ip          = "192.168.1.110/24"
     username    = "debian"
-    node        = "home"
+    clone_node  = "home" # où se trouve le template debian (400)
+    node        = "homelab"
     bridge      = "VnetLan"
   }
   "docker-sandbox" = {
@@ -115,7 +116,8 @@ vms = {
     disk_size   = 40
     ip          = "192.168.1.111/24"
     username    = "debian"
-    node        = "home"
+    clone_node  = "home" # où se trouve le template debian (400)
+    node        = "homelab"
     bridge      = "VnetLan"
   }
 }
