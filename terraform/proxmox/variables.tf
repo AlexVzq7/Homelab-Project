@@ -25,11 +25,12 @@ variable "template_vm_id" {
   description = "ID of the template VM to clone"
   type        = map(number)
   default = {
-    pfsense = 700
-    ubuntu  = 500
-    debian  = 400
-    windows = 800
-    kali    = 9000
+    pfsense    = 700
+    ubuntu     = 500
+    ubuntu2604 = 510
+    debian     = 400
+    windows    = 800
+    kali       = 9000
   }
 }
 

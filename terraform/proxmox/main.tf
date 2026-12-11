@@ -1,10 +1,10 @@
 resource "proxmox_virtual_environment_vm" "vm" {
-  for_each    = var.vms
-  name        = each.key
-  node_name   = var.node_assignment[each.value.node]
-  description = each.value.description
-  vm_id       = each.value.vm_id
-
+  for_each        = var.vms
+  name            = each.key
+  node_name       = var.node_assignment[each.value.node]
+  description     = each.value.description
+  vm_id           = each.value.vm_id
+  stop_on_destroy = true
   timeout_clone   = 3600
   timeout_migrate = 3600
 
