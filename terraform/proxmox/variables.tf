@@ -60,6 +60,7 @@ variable "vms" {
     disk_size      = number
     ip             = string
     gateway        = optional(string)
+    dns_servers    = optional(list(string))
     username       = string
     node           = string
     bridge         = string

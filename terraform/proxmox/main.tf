@@ -44,7 +44,7 @@ resource "proxmox_virtual_environment_vm" "vm" {
     for_each = each.value.use_cloud_init ? [1] : []
     content {
       dns {
-        servers = var.dns_servers
+        servers = each.value.dns_servers != null ? each.value.dns_servers : var.dns_servers
       }
       ip_config {
         ipv4 {
